@@ -28,4 +28,12 @@ yarn preview
 1. Connect your GitHub repository in Cloudflare Pages.
 2. Build command: `yarn build`
 3. Build output directory: `dist`
-4. `public/_redirects` is preconfigured for SPA fallback routing.
+4. `public/_redirects` and `public/_headers` are preconfigured for SPA fallback routing and caching.
+
+### Option 3: Firebase Hosting
+1. `firebase.json` and `.firebaserc` are preconfigured for project `madhu-gorige-portfolio`.
+2. Run:
+   ```bash
+   yarn build
+   npx firebase-tools deploy --only hosting
+   ```
