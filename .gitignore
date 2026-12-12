@@ -6,4 +6,6 @@ dist-ssr
 .env
 .env.*
 .firebase/
+*-debug.log
+
 
