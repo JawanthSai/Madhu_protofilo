@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="en" class="scroll-smooth">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Gorige Madhu Mohan Rao — Cyber Security &amp; Full Stack Developer</title>
+    <meta
+      name="description"
+      content="Portfolio of Gorige Madhu Mohan Rao — Computer Science & Cyber Security graduate from Kalasalingam University and Python Full Stack Developer. Explore published research in AI-driven cyber threat detection and IoT smart systems."
+    />
+    <meta
+      name="keywords"
+      content="Gorige Madhu Mohan Rao, Cyber Security, Python Full Stack Developer, ReactJS, IEEE ICICT, ScienceDirect, Kalasalingam University, Portfolio"
+    />
+    <meta name="author" content="Gorige Madhu Mohan Rao" />
+    <meta name="theme-color" content="#09090b" />
+
+    <!-- Open Graph -->
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Gorige Madhu Mohan Rao — Cyber Security &amp; Full Stack Developer" />
+    <meta
+      property="og:description"
+      content="Computer Science & Engineering (Cyber Security) graduate and Full Stack Python Developer building secure, intelligent, and data-driven software systems."
+    />
+    <meta property="og:image" content="/images/madhu-portrait.jpg" />
+
+    <!-- Twitter Card -->
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Gorige Madhu Mohan Rao — Portfolio" />
+    <meta
+      name="twitter:description"
+      content="Cyber Security Engineer & Python Full Stack Developer. Published IEEE & ScienceDirect researcher."
+    />
+    <meta name="twitter:image" content="/images/madhu-portrait.jpg" />
+
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- Prevent flash of incorrect theme -->
+    <script>
+      (function () {
+        try {
+          var saved = localStorage.getItem('theme');
+          var prefersDark = window.matchMedia('(prefers-color-scheme: dark)').matches;
+          var isDark = saved ? saved === 'dark' : prefersDark;
+          if (isDark) {
+            document.documentElement.classList.add('dark');
+          } else {
+            document.documentElement.classList.remove('dark');
+          }
+        } catch (e) {}
+      })();
+    </script>
+  </head>
+  <body class="bg-slate-50 text-zinc-900 antialiased selection:bg-emerald-500/20 selection:text-emerald-700 dark:bg-[#050811] dark:text-zinc-100 dark:selection:bg-emerald-400/20 dark:selection:text-emerald-300">
+    <div id="root"></div>
+    <script type="module" src="/src/main.jsx"></script>
+  </body>
+</html>
